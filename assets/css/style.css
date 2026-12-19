@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+main {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: 1.25rem;
+  padding-top: max(1.25rem, env(safe-area-inset-top));
+  padding-inline: max(1.25rem, env(safe-area-inset-left), env(safe-area-inset-right));
+  overflow-wrap: anywhere;
+}
+h1 {
+  font-size: clamp(1.5rem, 6vw, 2rem);
+}

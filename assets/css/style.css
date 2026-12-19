@@ -1,15 +1,1 @@
-body {
-  margin: 0;
-  font: 1rem/1.5 system-ui, sans-serif;
-}
-main {
-  max-width: 40rem;
-  margin-inline: auto;
-  padding: 1.25rem;
-  padding-top: max(1.25rem, env(safe-area-inset-top));
-  padding-inline: max(1.25rem, env(safe-area-inset-left), env(safe-area-inset-right));
-  overflow-wrap: anywhere;
-}
-h1 {
-  font-size: clamp(1.5rem, 6vw, 2rem);
-}
+:root{color-scheme:dark;--gold:#c5a059;--ivory:#f1e7d6;--bronze:#80683c}*{box-sizing:border-box}body{margin:0;background:#302e2b;color:var(--ivory);font:16px/1.6 system-ui,sans-serif;padding:12px}main{max-width:480px;margin:auto;background:#101010;border:1px solid #55462e;border-radius:20px;overflow:hidden}header,section,footer{padding:24px}header,footer,.center{text-align:center}h1,h2,h3,.month,.signature{font-family:Georgia,serif;color:var(--gold);font-weight:normal;line-height:1.2}h1{font-size:30px;margin:12px 0}h2{font-size:27px;text-align:center}h3{font-size:23px;text-align:center}.month{font-size:42px;font-style:italic;margin:12px 0}.eyebrow{letter-spacing:.22em;font-size:12px;color:var(--gold)}.heart{color:var(--gold);font-size:24px;display:flex;align-items:center;gap:12px;justify-content:center}.heart:before,.heart:after{content:'';height:1px;background:var(--bronze);flex:1}.hero{aspect-ratio:4/3;width:100%;object-fit:cover;display:block}.placeholder{display:grid;place-items:center;background:radial-gradient(ellipse,#443722,#171512);color:var(--gold);font:64px Georgia,serif;min-height:120px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photos figure{margin:0;text-align:center}.photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}.photos figcaption{font-size:12px;color:var(--gold)}.intro,.letter{font-family:Georgia,serif;font-style:italic;text-align:center;color:#e5d5ba}.details{border:1px solid #695536;border-radius:10px;padding:0 16px;margin:22px 0}.detail{padding:16px 0;border-bottom:1px solid #55462e}.detail:last-child{border:0}.detail strong{color:var(--gold);display:block}.price{font:30px Georgia,serif;color:#e9d4ad}ul{padding-left:22px}li::marker{color:var(--gold)}a.button{display:block;text-align:center;text-decoration:none;background:var(--gold);color:#171717;padding:12px;border-radius:8px;margin:10px 0;font-weight:600}a.secondary{background:transparent;color:var(--gold);border:1px solid var(--gold)}hr{border:0;border-top:1px solid var(--bronze);margin:24px 0}.signature{font-style:italic;font-size:25px}.numbers{display:grid;grid-template-columns:repeat(4,1fr);background:#191714;padding:14px 5px;border-radius:8px;margin-top:18px}.numbers b{display:block;font:27px Georgia,serif;color:var(--gold)}.numbers span{font-size:11px}small{color:#c7b79c}a:focus-visible{outline:2px solid white;outline-offset:3px}@media(max-width:350px){header,section,footer{padding:16px}}
